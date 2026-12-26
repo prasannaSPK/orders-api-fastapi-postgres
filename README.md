@@ -42,3 +42,14 @@ The password in `compose.yaml` is for local practice only.
 
 ## Next steps
 Database version of update and delete, tests, Kubernetes, GKE and CI/CD
+
+
+
+
+screenshots :
+
+<img width="3360" height="1256" alt="image" src="https://github.com/user-attachments/assets/9011263e-df7a-49cd-ab40-9be27f115af8" />
+
+<img width="3360" height="2056" alt="image" src="https://github.com/user-attachments/assets/eeed29f9-66d5-48e5-8628-720f72a9d68d" />
+
+
